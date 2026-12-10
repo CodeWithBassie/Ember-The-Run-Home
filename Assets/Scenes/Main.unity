@@ -167,6 +167,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2862844203222860042, guid: 2e1c80361c3a23d4b8c7edc15e837913, type: 3}
+      propertyPath: m_UpdateWhenOffscreen
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2862844203222860042, guid: 2e1c80361c3a23d4b8c7edc15e837913, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2bc2df376ba028147af538835be3c440, type: 2}
+    - target: {fileID: 2862844203222860042, guid: 2e1c80361c3a23d4b8c7edc15e837913, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0230e44a31650944483b0423c195a3f7, type: 2}
     - target: {fileID: 4831751270801450882, guid: 2e1c80361c3a23d4b8c7edc15e837913, type: 3}
       propertyPath: m_Name
       value: Boy1
